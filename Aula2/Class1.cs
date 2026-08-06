@@ -4,7 +4,7 @@ using System.Text;
 
 namespace AulaBackend.NovaPasta
 {
-    internal class Class1
+    internal class Class2
     {
     }
 }

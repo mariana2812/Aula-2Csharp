@@ -1,8 +1,8 @@
 ﻿using System;
 
-class Program
+class Program4
 {
-    static void Main()
+    static void main4()
     {
         Console.WriteLine("Digite seu nome:");
         string nome = Console.ReadLine();
